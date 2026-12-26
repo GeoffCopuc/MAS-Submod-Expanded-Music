@@ -51,67 +51,56 @@ screen expandedmusic_settings_additional():
     zorder 200
     style_prefix "confirm"
     add mas_getTimeFile("gui/overlay/confirm.png")
-    
+
     frame:
         vbox:
             spacing 10
 
-            hbox:
-                style_prefix "generic_fancy_check"
-                spacing 5
-                
-                textbutton _("Play With Me (Variant 6)"):
-                    action [
-                        ToggleSetMembership(persistent._ms_enabled_songs, "playwithme_var6"),
-                        Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
-                    ]
-                
-                if not store.mas_egg_manager.sayori_enabled():
-                    textbutton _("Sayo-Nara"):
-                        action [
-                            ToggleSetMembership(persistent._ms_enabled_songs, "sayo_nara"),
-                            Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
-                        ]
-            
             vbox:
                 text _("Bonus tracks:")
                 hbox:
                     style_prefix "generic_fancy_check"
                     spacing 5
-                    
+
                     textbutton _("Poems Are Forever"):
                         action [
                             ToggleSetMembership(persistent._ms_enabled_songs, "poems_forever"),
                             Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
                         ]
-                    
+
                     textbutton _("Doki Doki"):
                         action [
                             ToggleSetMembership(persistent._ms_enabled_songs, "doki_doki"),
                             Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
                         ]
-            
+
+            textbutton _("Doki Doki Literature Club Plus!"):
+                action [
+                    ToggleSetMembership(persistent._ms_enabled_songs, "ddlc_plus"),
+                    Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
+                ]
+
             vbox:
-                text _("Doki Doki Literature Club Plus!:")
+                text _("DDLC+ bonus tracks:")
                 hbox:
                     style_prefix "generic_fancy_check"
                     spacing 5
-                    
-                    textbutton _("OST"):
-                        action [
-                            ToggleSetMembership(persistent._ms_enabled_songs, "ddlc_plus"),
-                            Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
-                        ]
-                    
+
                     textbutton _("Dear Sunshine"):
                         action [
                             ToggleSetMembership(persistent._ms_enabled_songs, "dear_sunshine"),
                             Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
                         ]
-                    
+
                     textbutton _("Candy Hearts"):
                         action [
                             ToggleSetMembership(persistent._ms_enabled_songs, "candy_hearts"),
+                            Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
+                        ]
+
+                    textbutton _("My Song, Your Note (Piano Cover)"):
+                        action [
+                            ToggleSetMembership(persistent._ms_enabled_songs, "msyn_piano_cover"),
                             Function(store.songs.initMusicChoices, store.mas_egg_manager.sayori_enabled())
                         ]
             
