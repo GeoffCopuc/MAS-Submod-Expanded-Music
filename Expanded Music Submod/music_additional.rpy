@@ -132,7 +132,7 @@ init 1 python in songs:
             # DDLC Plus
             if "ddlc_plus" in store.persistent._ms_enabled_songs:
                 music_choices.append((MY_SONG_YOUR_NOTE, FP_MY_SONG_YOUR_NOTE))
-            if "msyn_piano_cover" in store.persistent._ms_enabled_songs
+            if "msyn_piano_cover" in store.persistent._ms_enabled_songs:
                 music_choices.append((MSYN_PIANO_COVER, FP_MSYN_PIANO_COVER))
             if "ddlc_plus" in store.persistent._ms_enabled_songs:
                 music_choices.append((PEACHY_PIE, FP_PEACHY_PIE))
