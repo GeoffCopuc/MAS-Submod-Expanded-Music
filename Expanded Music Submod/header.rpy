@@ -3,7 +3,7 @@ init -990 python in mas_submod_utils:
         author="Geoff Copuc",
         name="Expanded Music",
         description="Inserts more music from the original game and DDLC+ into the music menu and allows Monika to choose the music herself.",
-        version="0.2.2",
+        version="0.3.0",
         settings_pane="expandedmusic_settings_main"
     )
 
