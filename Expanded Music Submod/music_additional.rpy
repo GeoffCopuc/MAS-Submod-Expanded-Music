@@ -104,11 +104,13 @@ init 1 python in songs:
             music_choices.append((OHAYOU_SAYORI, FP_OHAYOU_SAYORI))
             music_choices.append((LOVE_AND_LIT, FP_LOVE_AND_LIT))
             music_choices.append((PLAY_WITH_ME, FP_PLAY_WITH_ME))
+            #music_choices.append((PLAYWITHME_VAR6, FP_PLAYWITHME_VAR6))
             music_choices.append((POEM_PANIC, FP_POEM_PANIC))
             music_choices.append((DAIJOUBU, FP_DAIJOUBU))
             music_choices.append((MY_FEELS, FP_MY_FEELS))
             music_choices.append((MY_CONF, FP_MY_CONF))
             music_choices.append((STILL_LOVE, FP_STILL_LOVE))
+            #music_choices.append((SAYO_NARA_SENS, FP_SAYO_NARA))
 
             # Okay, Everyone!
             music_choices.append((OKAY_EV, FP_OKAY_EV))
@@ -130,7 +132,7 @@ init 1 python in songs:
             # DDLC Plus
             if "ddlc_plus" in store.persistent._ms_enabled_songs:
                 music_choices.append((MY_SONG_YOUR_NOTE, FP_MY_SONG_YOUR_NOTE))
-            if "piano_cover" in store.persistent._ms_enabled_songs
+            if "msyn_piano_cover" in store.persistent._ms_enabled_songs
                 music_choices.append((MSYN_PIANO_COVER, FP_MSYN_PIANO_COVER))
             if "ddlc_plus" in store.persistent._ms_enabled_songs:
                 music_choices.append((PEACHY_PIE, FP_PEACHY_PIE))
@@ -148,12 +150,6 @@ init 1 python in songs:
                 music_choices.append((DEAR_SUNSHINE, FP_DEAR_SUNSHINE))
             if "candy_hearts" in store.persistent._ms_enabled_songs:
                 music_choices.append((CANDY_HEARTS, FP_CANDY_HEARTS))
-
-            # Misc
-            if "playwithme_var6" in store.persistent._ms_enabled_songs:
-                music_choices.append((PLAYWITHME_VAR6, FP_PLAYWITHME_VAR6))
-            if "sayo_nara" in store.persistent._ms_enabled_songs:
-                music_choices.append((SAYO_NARA_SENS, FP_SAYO_NARA))
 
         else:
             music_choices.append((SAYO_NARA, FP_SAYO_NARA))
