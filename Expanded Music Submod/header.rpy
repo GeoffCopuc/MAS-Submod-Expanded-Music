@@ -39,12 +39,14 @@ screen expandedmusic_settings_main():
                 action Show("expandedmusic_settings_additional")
                 hovered SetField(tooltip, "value", "Configure the songs this submod adds to the music menu")
                 unhovered SetField(tooltip, "value", tooltip.default)
+                xoffset -22
             
             textbutton _("{b}Random Music Whitelist{/b}"):
                 selected False
                 action Show("expandedmusic_settings_random")
                 hovered SetField(tooltip, "value", "Configure the songs Monika can choose from when asking her to play music")
                 unhovered SetField(tooltip, "value", tooltip.default)
+                xoffset -22
 
 screen expandedmusic_settings_additional():
     modal True
